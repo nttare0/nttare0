@@ -1,7 +1,7 @@
 # Ntare Shema Prince
 
 <p align="center">
-  <strong>Based in Rwanda</strong> · Open to work
+  <strong>Open to work</strong>
 </p>
 
 <p align="center">
