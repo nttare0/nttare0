@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nttare0.netlify.app">Portfolio</a> ·
+  <a href="https://nttare0.vercel.app">Portfolio</a> ·
   <a href="mailto:nttare0@gmail.com">Email</a> ·
   <a href="https://github.com/nttare0">GitHub</a>
 </p>
